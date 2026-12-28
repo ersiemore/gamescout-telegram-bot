@@ -1,0 +1,23 @@
+# Локальные ключи и настройки
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# История запросов, служебные файлы SQLite и логи
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.session*
+
+# Окружение, кэш и настройки редактора
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
